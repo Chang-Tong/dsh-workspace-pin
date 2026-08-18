@@ -1,0 +1,10 @@
+# dsh-workspace-pin bundle patch.
+#
+# A `dsh.bundle` patch layer: this file is applied by `dsh plugin`-managed
+# profiles on top of the dsh-base and dsh-web-app bundle layers. It inserts
+# the workspace-pin browser-plugin row; the web client roster picks the
+# package up through its `dsh.client` declaration and serves its browser
+# bundle under /plugins/dsh-workspace-pin/client.js.
+- insert:
+    - id: workspace-pin
+      name: dsh-workspace-pin

@@ -1,0 +1,48 @@
+{
+  "name": "dsh-workspace-pin",
+  "version": "0.1.0",
+  "description": "DSH browser plugin: keeps the sidebar workspace list sorted by recency — a workspace whose sessions changed most recently is pinned to the top. / DSH 网页客户端插件：自动把最近发生变化的会话所在工作区顶到侧边栏列表最前。",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsdown"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "cordis",
+    "plugin",
+    "workspace"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Chang-Tong/dsh-workspace-pin.git"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0"
+  },
+  "devDependencies": {
+    "tsdown": "^0.22.2"
+  }
+}
